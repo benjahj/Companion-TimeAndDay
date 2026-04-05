@@ -1,0 +1,16 @@
+{
+  "name": "companion-module-generic-time-and-day-dev",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "companion-module-build"
+  },
+  "dependencies": {
+    "@companion-module/base": "~1.14.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

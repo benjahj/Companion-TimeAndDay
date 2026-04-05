@@ -1,0 +1,27 @@
+{
+  "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+  "id": "generic-time-and-day-dev",
+  "name": "Time and Day Dev",
+  "shortname": "Time&Day",
+  "description": "Time and weekday conditions — check if current time and day is within a specified range",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": "",
+  "bugs": "",
+  "maintainers": [
+    {
+      "name": "Benjamin",
+      "email": ""
+    }
+  ],
+  "runtime": {
+    "type": "node18",
+    "api": "nodejs-ipc",
+    "apiVersion": "0.0.0",
+    "entrypoint": "../src/main.js"
+  },
+  "legacyIds": [],
+  "manufacturer": "Generic",
+  "products": ["Time and Day Dev"],
+  "keywords": ["time", "clock", "schedule", "condition", "day", "weekday"]
+}
